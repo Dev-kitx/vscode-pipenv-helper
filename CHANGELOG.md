@@ -9,6 +9,13 @@ All notable changes to this project will be documented in this file.
 
 
 
+
+## [v0.1.8] - 2026-12-06
+
+### 📦 Build
+
+- **deps**: bump all dependencies to latest versions (#80) ([b1bf36c](https://github.com/Dev-kitx/vscode-pipenv-helper/commit/b1bf36c452bb21e250fa29beade9b9ada698b8c9)) by @aakashbasa
+
 ## [v0.1.7] - 2026-08-29
 
 _No notable changes._
